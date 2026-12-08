@@ -1,0 +1,17 @@
+# Virtual environments
+.venv*/
+
+# IDE folders
+.vs/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets / API keys
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
